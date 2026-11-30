@@ -17,3 +17,10 @@ yt-dlp、Whisper、FFmpeg Skill、Ghost Editor、Claude Shorts、Three.js Skills
 
 - 顔ぶれは「素材取得（yt-dlp）→文字起こし（Whisper）→加工（FFmpeg）→動き付け（Motion 系／HyperFrames）」という編集工程の部品集で、Claude 本体はそれらを束ねる指揮役という構図。単体の動画生成AIではなく、既存の無料ツールを Skill で接続する発想
 - 既存ノートの「Claude動画制作ツール5選」（@ippeimatsuo）にも HyperFrames が重なって登場しており、この分野の定番部品になりつつある
+
+## 追記（2026-11-27）— 同じ15選の別アカウント版で不足分を補完（AIPreneur Academy）
+
+- @aipreneur_academy の投稿（2026-11-23）https://www.instagram.com/p/DgHHkIFOStR/ が同じ「Claudeを動画編集者にする無料リポジトリ15選」で、キャプションに工程別の内訳が文章で書かれていたため、別ノートにせずここへ追記。前回読み取れなかった名前の多くが判明した
+- 工程別：①入力・素材収集＝yt-dlp ②文字起こし・字幕＝Whisper、WhisperX（タイムスタンプ精度が高い方） ③編集・シーン検出＝FFmpeg Skill、Video Use、Herk Edit Kit、PySceneDetect ④ショート化・転用＝Claude Shorts ⑤モーション・映像制作＝Three.js Skills、Motion Skills、Motion Graphics ⑥エージェント型の一貫制作＝HyperFrames、OpenMontage、Claude 動画スキルのキュレーション集
+- 前回の10件（yt-dlp、Whisper、FFmpeg Skill、Ghost Editor、Claude Shorts、Three.js Skills、Motion Skills、MotionClone、HyperFrames、Awesome Skills）と合わせると、Ghost Editor、MotionClone、Awesome Skills（キュレーション集相当か）を含め15件の顔ぶれがほぼ揃った。ただし両投稿のリストが完全一致するかは、各リンク先までは未確認
+- そちらの主張の芯は「道具そのものより、Claude がワークフローの頭脳として複数ツールを束ねる」という点。全15リンクは「VIDEO EDITOR」コメントで送付
