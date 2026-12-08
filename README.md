@@ -3,15 +3,17 @@
 Instagram / Threads / X / YouTube の投稿から仕分け・要約した学習ノート集です。
 公開ページ: https://om10cg7.github.io/learn-hub/
 
-## フォルダ構成
+## フォルダ構成（7カテゴリ）
 
 | フォルダ | 内容 |
 |---|---|
 | `ui/` | UI/UX デザイン・モーション・ビジュアル大図鑑＆学習ノート |
-| `ai-skills/` | AI スキル・ツール・MCP・リポジトリ集 |
-| `threads-prompt/` | 画像・動画生成プロンプト集 |
-| `ai-picture/` | 写真の撮影・編集・ライティング技法 |
-| `etc/` | 上記に分類されない投稿の要約 |
+| `ai-skills/` | Claude Code・AIエージェント・MCP・開発ツール・リポジトリ集 |
+| `video-3d/` | AI 動画生成・Remotion・Three.js・Blender・クリエイティブコーディング |
+| `prompts/` | 画像・動画生成プロンプト集 |
+| `photo/` | 写真撮影・ライティング・カラーグレーディング技法 |
+| `music-art/` | 音楽制作・ライブコーディング・サンプリング・アート関連 |
+| `etc/` | SNS運用・ビジネス・一般技術解説・その他 |
 | `scripts/` | サイト自動ビルド (`build_site.py`)・重複チェック (`check_duplicate.py`) |
 | `_queue.md` | X 取得保留・ユーザー判断待ちキュー |
 

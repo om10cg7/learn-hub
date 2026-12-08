@@ -18,30 +18,45 @@ DIST = ROOT / "dist"
 CATEGORIES = [
     {
         "dir": "ui",
-        "title": "UI/UX",
-        "lead": "UI/UX デザイン＆トレンド用語 ビジュアル大図鑑と学習ノート。",
+        "title": "UI/UX・デザイン",
+        "lead": "UI/UX デザイン・配色・モーション・ビジュアル大図鑑と学習ノート。",
     },
     {
         "dir": "ai-skills",
-        "title": "AIのスキル・道具",
-        "lead": "Claude スキルや AI ツール・リポジトリ集の要約一覧とノート。",
+        "title": "AI エージェント・開発ツール",
+        "lead": "Claude Code・Skills・MCP・AI ツール・GitHub リポジトリ集の要約。",
     },
     {
-        "dir": "threads-prompt",
-        "title": "生成プロンプト",
-        "lead": "Threads・Instagram で配布された生成プロンプトのノート集（コピーボタン付き）。",
+        "dir": "video-3d",
+        "title": "AI 動画・3D・映像制作",
+        "lead": "動画生成 AI・Remotion・Three.js・Blender・クリエイティブコーディング。",
     },
     {
-        "dir": "ai-picture",
-        "title": "写真の技法",
-        "lead": "写真の撮り方・編集・ライティング技法のノート集。",
+        "dir": "prompts",
+        "title": "生成プロンプト集",
+        "lead": "画像・動画生成プロンプトのノート集（コピーボタン付き）。",
+    },
+    {
+        "dir": "photo",
+        "title": "写真・撮影・編集技法",
+        "lead": "写真の撮り方・ライティング・カラーグレーディング技法。",
+    },
+    {
+        "dir": "music-art",
+        "title": "音楽・サウンド・アート",
+        "lead": "音楽制作・ライブコーディング・サンプリング・アート関連の要約。",
     },
     {
         "dir": "etc",
-        "title": "etc",
-        "lead": "上記4カテゴリに当てはまらない投稿の要約集。",
+        "title": "その他・SNS・技術解説",
+        "lead": "SNS運用・ビジネス・一般技術解説など、上記以外の要約集。",
     },
 ]
+
+LEGACY_REDIRECTS = {
+    "threads-prompt": "prompts",
+    "ai-picture": "photo",
+}
 
 COMMON_CSS = """
   :root { --bg:#f7f7f5; --card:#fff; --text:#222; --muted:#555; --border:#e3e3de; --accent:#0b5cad; }
@@ -70,6 +85,9 @@ COMMON_CSS = """
   .links a:hover { text-decoration: underline; }
   .copy-btn { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer; font-weight: 600; }
   .copy-btn.done { background: #2e7d32; }
+  .ftabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .ftab { background: #fff; border: 1px solid var(--border); color: var(--muted); padding: 5px 12px; border-radius: 999px; font-size: 13px; cursor: pointer; font-weight: 600; }
+  .ftab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 """
 
 
@@ -408,8 +426,19 @@ def render_card(note: dict[str, Any]) -> str:
         else ""
     )
     search_blob = html.escape(f'{note["title"]} {note["author"]} {note["subcat"]} {note["summary"]}'.lower())
+    u_low = note["url"].lower()
+    if "instagram.com" in u_low:
+        plat = "ig"
+    elif "threads." in u_low:
+        plat = "threads"
+    elif "x.com" in u_low or "twitter.com" in u_low:
+        plat = "x"
+    elif "youtu" in u_low:
+        plat = "youtube"
+    else:
+        plat = "other"
 
-    return f"""<article class="card" data-text="{search_blob}">
+    return f"""<article class="card" data-text="{search_blob}" data-plat="{plat}">
   {media_html}
   <div class="body">
     <div class="meta">{meta_str}</div>
@@ -440,6 +469,13 @@ def build_standard_category(cat: dict[str, str], notes: list[dict[str, Any]]) ->
   <a class="back" href="../index.html">← 学習ノート集トップへ</a>
   <h1>{html.escape(cat["title"])}（全{len(notes)}件）</h1>
   <p class="lead">{html.escape(cat["lead"])}</p>
+  <div class="ftabs" id="ftabs">
+    <button class="ftab active" data-plat="all">すべて</button>
+    <button class="ftab" data-plat="ig">Instagram</button>
+    <button class="ftab" data-plat="x">X</button>
+    <button class="ftab" data-plat="threads">Threads</button>
+    <button class="ftab" data-plat="youtube">YouTube</button>
+  </div>
   <div class="search"><input id="q" type="search" placeholder="キーワード検索（タイトル・作者・内容）"></div>
   <main class="grid" id="grid">
     {cards_html}
@@ -448,12 +484,23 @@ def build_standard_category(cat: dict[str, str], notes: list[dict[str, Any]]) ->
 <script>
 const q = document.getElementById('q');
 const cards = document.querySelectorAll('#grid .card');
-q.addEventListener('input', () => {{
+const ftabs = document.querySelectorAll('.ftab');
+let curPlat = 'all';
+function applyFilter() {{
   const v = q.value.trim().toLowerCase();
   cards.forEach(c => {{
-    c.style.display = (!v || (c.dataset.text || '').includes(v)) ? 'flex' : 'none';
+    const okPlat = (curPlat === 'all' || c.dataset.plat === curPlat);
+    const okText = (!v || (c.dataset.text || '').includes(v));
+    c.style.display = (okPlat && okText) ? 'flex' : 'none';
   }});
-}});
+}}
+ftabs.forEach(b => b.addEventListener('click', () => {{
+  ftabs.forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  curPlat = b.dataset.plat;
+  applyFilter();
+}}));
+q.addEventListener('input', applyFilter);
 function copyPromptText(btn) {{
   navigator.clipboard.writeText(btn.dataset.prompt).then(() => {{
     const orig = btn.textContent;
@@ -650,6 +697,20 @@ def main() -> None:
         print(f"[BUILD] {cdir}: {len(notes)} notes")
 
     build_root_index(stats)
+
+    # Write legacy redirects for renamed folders
+    for old_dir, new_dir in LEGACY_REDIRECTS.items():
+        rdir = DIST / old_dir
+        rdir.mkdir(parents=True, exist_ok=True)
+        (rdir / "index.html").write_text(
+            f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">'
+            f'<meta http-equiv="refresh" content="0;url=../{new_dir}/index.html">'
+            f'<title>Moved</title></head><body>'
+            f'<p><a href="../{new_dir}/index.html">移動しました ({new_dir}/)</a></p>'
+            f'</body></html>',
+            encoding="utf-8",
+        )
+
     print(f"[DONE] Site built in {DIST}")
 
 
