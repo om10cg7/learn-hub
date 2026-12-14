@@ -22,6 +22,7 @@ Muse の「振り分け・要約チャット」で発生する **X 取得保留*
 - [x] **Q-11** | 2026-12-04 | `@_creatorzz_` | https://x.com/_creatorzz_/status/2128372486475784616 | 未取得（2026-12-04 の試行時、スマホ側ブラウザが利用不可のため保留・内容未確認）→ 2026-12-04 取得完了 → ai-picture にノート化（2026-12-03-x-2128372486475784616.md）
 - [x] **Q-12** | 2026-12-05 | `@usa15rokiroki` | https://x.com/usa15rokiroki/status/2128821720115200330 | 未取得（2026-12-05 の試行時、スマホ側ブラウザが利用不可のため保留・内容未確認）→ 2026-12-05 取得完了 → ai-picture にノート化（2026-12-04-x-2128821720115200330.md）
 - [x] **Q-13** | 2026-12-08 | `@ClaudeCode_UT` | https://x.com/ClaudeCode_UT/status/2129841086726336881 | 未取得（2026-12-08 の試行時、スマホ側ブラウザが利用不可のため保留・内容未確認）→ 2026-12-09 取得完了 → ai-skills にノート化（2026-12-07-x-2129841086726336881.md）
+- [ ] **Q-14** | 2026-12-12 | `@ClaudeCode_UT` | https://x.com/ClaudeCode_UT/status/2131403878373691611 | 未取得（2026-12-12 の試行時、スマホ側ブラウザが利用不可のため保留・内容未確認。使えるタイミングで間隔を開けて再試行）
 
 ---
 
@@ -47,6 +48,8 @@ Muse の「振り分け・要約チャット」で発生する **X 取得保留*
 - [ ] **A-16** | 追記提案 | 2026-11-25提示 | Instagram `@ui_motion_prompts`「Button Part 7」→ 重複（Button Part 1 のノートと内容同一）。「紙版の言い換え表現」を Button Part 1 のノート（ui）へ追記するか？
 - [ ] **A-17** | 追記提案 | 2026-11-26提示 | Threads `@himanshubuilds`「Scrolltide」→ 重複（既存 `@lucass0x`「デザインリソース5選」のノートに収録済み）。価格 $299 とサイト最新実数を追記するか？
 - [ ] **A-18** | 追記提案 | 2026-11-29提示 | X `@sumika45379`「papercraft 紹介」→ 重複（既存 ai-skills ノート `@aiadventureryt`、github.com/xikhar/papercraft）。SKILL.md の数値ルール（紙の厚みは主役の高さの1.5〜3%／影の色の決まり／カメラ40〜55度／折り目で立ち上げる／見直し最大3周／書き出しに Python・Playwright・ffmpeg）と導入コマンド `npx skills add xikhar/papercraft` を既存ノートへ追記するか？
+- [ ] **A-19** | 追記提案 | 2026-12-11提示 | X `@kawai_design`「Webモーション用語辞典 覚えておきたい20個の呼び方」（2026-12-10、https://x.com/kawai_design/status/2130867604386685145 ）→ 重複（既存 ui ノート `2026-11-20-2123748191615275464.md` と同一タイトル・同一20用語の再投稿）。今回の固有要素「選び方のチェック5点（①出現・強調・状態伝達のどれか決める ②操作の邪魔にならない短さ ③全部を同時に動かさない ④実機で読みやすさ確認 ⑤reduced-motion への対応）」と意図→用語の例（徐々に現れる→フェードイン／横から入る→スライドイン／順番に現れる→スタガー）を既存ノートへ追記するか？
+- [ ] **A-20** | 追記提案 | 2026-12-14提示 | Threads `@davidm_ai`「20 animation principles」（2026-12-13、https://www.threads.com/@davidm_ai/post/Dg58g4EClR4 ）→ 重複（同日投稿の Instagram 版と同一内容のクロスポスト、既存 ui ノート `2026-12-13-ig-Dg59-Ltg-Ld.md` に収録済み）。作者返信の学習ページURL https://learning.atheros.ai/concepts/20-animation-ux-principles を既存ノートへ追記するか？
 
 ---
 
