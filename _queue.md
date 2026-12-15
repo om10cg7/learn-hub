@@ -50,6 +50,7 @@ Muse の「振り分け・要約チャット」で発生する **X 取得保留*
 - [ ] **A-18** | 追記提案 | 2026-11-29提示 | X `@sumika45379`「papercraft 紹介」→ 重複（既存 ai-skills ノート `@aiadventureryt`、github.com/xikhar/papercraft）。SKILL.md の数値ルール（紙の厚みは主役の高さの1.5〜3%／影の色の決まり／カメラ40〜55度／折り目で立ち上げる／見直し最大3周／書き出しに Python・Playwright・ffmpeg）と導入コマンド `npx skills add xikhar/papercraft` を既存ノートへ追記するか？
 - [ ] **A-19** | 追記提案 | 2026-12-11提示 | X `@kawai_design`「Webモーション用語辞典 覚えておきたい20個の呼び方」（2026-12-10、https://x.com/kawai_design/status/2130867604386685145 ）→ 重複（既存 ui ノート `2026-11-20-2123748191615275464.md` と同一タイトル・同一20用語の再投稿）。今回の固有要素「選び方のチェック5点（①出現・強調・状態伝達のどれか決める ②操作の邪魔にならない短さ ③全部を同時に動かさない ④実機で読みやすさ確認 ⑤reduced-motion への対応）」と意図→用語の例（徐々に現れる→フェードイン／横から入る→スライドイン／順番に現れる→スタガー）を既存ノートへ追記するか？
 - [ ] **A-20** | 追記提案 | 2026-12-14提示 | Threads `@davidm_ai`「20 animation principles」（2026-12-13、https://www.threads.com/@davidm_ai/post/Dg58g4EClR4 ）→ 重複（同日投稿の Instagram 版と同一内容のクロスポスト、既存 ui ノート `2026-12-13-ig-Dg59-Ltg-Ld.md` に収録済み）。作者返信の学習ページURL https://learning.atheros.ai/concepts/20-animation-ux-principles を既存ノートへ追記するか？
+- [ ] **A-21** | 追記提案 | 2026-12-15提示 | Instagram `@aiwithclara`（Clara Parkings）「The Woven Atlas — 紙と糸の世界都市10選」（2026-11-23、https://www.instagram.com/p/DgFDT-kDHKC/ ）→ 重複（既存 prompts ノート `34-aiwithphil-woven-atlas-city-posters.md`＝@ai.withphil の20都市版と同一シリーズ・同一造形レシピの別作者再展開。「CITY」コメントでプロンプト配布の形式も同じ）。今回の固有要素「都市の顔ぶれが異なる10都市（Paris／Venice／Kyoto／Santorini／Istanbul／Prague／Rio de Janeiro／Dubai／New York／Amsterdam。既存と共通は Venice・Kyoto のみ）」「使用ツール表記 VOSU AI（既存は Picsart Flow・GPT Image 2.5）」「1つの再利用しやすいスタイルプロンプトという打ち出し」を既存ノートへ追記するか？
 
 ---
 

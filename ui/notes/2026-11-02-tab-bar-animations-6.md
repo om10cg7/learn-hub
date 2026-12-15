@@ -3,7 +3,7 @@
 - 出典：Instagram @ui_motion_prompts のリール「Tab Bar Part 1」（2026-10-31投稿、日英バイリンガル投稿）
   - https://www.instagram.com/reel/DfLt74CjduQ/
   - 2×3グリッドで6種のタブ切り替え演出を同時ループ再生する形式。内容は動画解析に基づく
-- 関連：図鑑の「LPモーションパターン」「コードで作るモーション」、notes/2026-10-29-mobile-menu-styles-8.md（メニュー形式の分類と対）
+- 関連：図鑑の「LPモーションパターン」「コードで作るモーション」、notes/2026-10-29-mobile-menu-styles-8.md（メニュー形式の分類と対）、notes/2026-12-12-ig-Dg2KJZ4xK5g.md（別選定のタブバー6種、@uiximran）
 
 ## 6種のアニメーション
 
