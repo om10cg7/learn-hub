@@ -29,3 +29,4 @@ Eco Lab | Studio（@ecolab_studio）のカルーセル（11枚）。真紅の砂
 ## 関連作
 
 - 同作者の続編 [SILENT DUNES](2026-12-07-ig-DgrPcmDE-JD.md)（2026-12-07）: ラクダに乗って砂漠を渡る旅人を角度を変えて描くバリエーション集。被写体・構図が異なる別作品
+- [THE FISHERMAN](2026-12-16-ig-DhBLnq8Emvb.md)（2026-12-16）: 白い砂州と木造船、一人の漁師を鳥瞰する Eco Lab 系のプロンプト作例

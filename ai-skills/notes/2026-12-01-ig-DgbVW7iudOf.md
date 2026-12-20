@@ -43,3 +43,4 @@ Google Research の無料ツール「Harness²（Harness 2）」で、使うた�
 
 - [Google Artemis（Android操作OSS、同作者）](2026-10-26-DemTZvqNMOB.md)
 - [AIエージェントの費用を抑える仕組み12選（Swarm）](2026-12-14-x-2132436902603280777.md)
+- [Claudeに毎日1本動画を投稿させる自動化マシン（同作者）](2026-12-12-ig-Dg2dWAuNS-H.md)
