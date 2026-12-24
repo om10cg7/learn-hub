@@ -38,3 +38,4 @@ category: ai-skills
 - 作者の返信・コメント欄にプロンプト配布はなし（確認済み）。
 - 関連：video-3d の「動画生成AIなしでYouTubeアバター作成」（@husky__create）でも Nano Banana 3 の静止画パーツ活用が扱われている。
 - 関連：@anstapnever「Gemini Nano Banana 3向けGitHubリポジトリ Tier表20選」（ai-skills、2026-12-11-x-2131139438348812738.md）は活用リポジトリ集。
+- 関連：@charliehills「Nano Banana 3で試す18のプロンプト」（prompts、2026-12-09-ig-DguXdVaCEie.md）はプロンプト作例18件。
